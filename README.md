@@ -6,18 +6,21 @@ Personal portfolio for applied AI, manufacturing software, and EV platforms — 
 
 | Site | Repository | URL |
 |------|------------|-----|
-| Portfolio — minimal landing | [vgandhi1/vgandhi1.github.io](https://github.com/vgandhi1/vgandhi1.github.io) | https://vgandhi1.github.io/ |
-| Portfolio — full catalog | (same repo) | https://vgandhi1.github.io/index-full.html |
+| Portfolio — Physical & Industrial AI landing | [vgandhi1/vgandhi1.github.io](https://github.com/vgandhi1/vgandhi1.github.io) | https://vgandhi1.github.io/ |
+| Portfolio — full catalog & archive | (same repo) | https://vgandhi1.github.io/index-full.html |
+| Live MVPs & Web Apps | (same repo) | https://vgandhi1.github.io/mvp.html |
 | Interactive lab | [vgandhi1/interactive-lab](https://github.com/vgandhi1/interactive-lab) | https://vgandhi1.github.io/interactive-lab/ |
+| ReelVault (Live AI App) | [vgandhi1/ReelVault](https://github.com/vgandhi1/ReelVault) | https://vgandhi1.github.io/ReelVault/ |
 
 ---
 
 ## What’s on the site
 
-Two custom static landing pages:
+Unified **Frosted-Glass Light** theme (matched to Interactive Lab) across the portfolio, subpages, and Interactive Lab:
 
-- **`index.html`** — minimal landing (`portfolio_min.css`), leading with applied AI + data work.
-- **[`index-full.html`](https://vgandhi1.github.io/index-full.html)** — full project catalog (`portfolio_home.css`): every repo grouped by pillar with filter tabs. Linked from the `index.html` footer (“Full catalog”).
+- **`index.html`** — Physical & Industrial AI landing (`portfolio_min.css`): 5-layer Physical AI architecture stack, filterable flagship systems (AEGIS, Edge Telemetry Plane, VLA-bench, Semantic SLAM Rover, Cell-to-Pack, OMNI-Mesh, APEX-recover, TeleOp Flywheel, Overdrive OTA), and direct spotlights to **Interactive Lab** and **ReelVault**.
+- **[`index-full.html`](https://vgandhi1.github.io/index-full.html)** — full project catalog (`portfolio_home.css`): every repo grouped by pillar with filter tabs, plus enterprise quality/warranty NLP archives.
+- **[`mvp.html`](https://vgandhi1.github.io/mvp.html)** — live web apps and product demos including **ReelVault**, Weather WebApp, TeleOp Flywheel, SmartFound, OCR Expense Intelligence, and Motel Portal.
 
 `index.html` sections:
 
